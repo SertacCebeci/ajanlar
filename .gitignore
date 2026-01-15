@@ -1,0 +1,6 @@
+# Ignore generated assets and logs (all subfolders and contents)
+generations/**
+logs/**
+
+
+.env
